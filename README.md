@@ -25,16 +25,17 @@ operational visibility and resilience against backend process failures.
 
 ## Engineering Highlights
 
-| Metric | Verified Result |
+| Engineering Metric | Verified Result |
 |---|---|
-| Concurrent drone missions | 60 |
-| Backend automated tests | 17/17 passed |
-| Frontend and flight-path tests | 14/14 passed |
-| End-to-end integration checks | 10/10 passed |
-| Backend crash recovery demonstrations | 2 successful |
-| Long-running navigation | 10 minutes verified |
-| Flight speed | 40-80 km/h |
-| Dependency vulnerability reduction | 93.94% |
+| Concurrent fleet orchestration | 60 drones |
+| Automated and integration checks | 41/41 passed |
+| Backend crash recovery | Successfully validated twice |
+| Long-running workflow execution | 10-minute navigation |
+| Flight dynamics | 40-80 km/h |
+| Mission failure compensation | Successfully validated |
+| Real-time telemetry | WebSocket-based |
+| Connectivity recovery | Successfully validated |
+| Emergency return handling | Successfully validated |
 
 ## Core Capabilities
 
@@ -310,24 +311,18 @@ Run live audits independently without competing active missions.
 
 ## Security Engineering
 
-AeroSaga incorporates dependency vulnerability analysis, environment-based
-credential management, API input validation and restricted network bindings.
+AeroSaga incorporates security-conscious engineering practices across application development, dependency management and infrastructure configuration.
 
-| Security Metric | Initial | Updated |
-|---|---|---|
-| High severity findings | 24 | 0 |
-| Critical severity findings | 9 | 2 |
-| Total dependency findings | 33 | 2 |
+- Environment-based credential management.
+- REST API input validation and structured error handling.
+- Dependency vulnerability analysis using Trivy and npm audit.
+- Targeted dependency upgrades with automated regression testing.
+- Restricted network bindings for local services.
+- Git-based exclusion of sensitive configuration files.
 
-Reported dependency findings were reduced by 93.94% through targeted
-dependency upgrades and regression testing.
+The default configuration restricts services to localhost. Public deployment requires additional authentication, authorization and infrastructure security controls.
 
-The two residual Spring MVC findings relate to specific view-rendering
-features not identified in the current application source review.
-
-The default service configuration uses loopback-only network bindings.
-Public deployment would require authentication, authorization, further
-security validation and appropriate infrastructure controls.
+Detailed security assessments are available in [SECURITY.md](SECURITY.md).
 
 ## Engineering Principles
 
@@ -356,6 +351,7 @@ Developed during the Infotact Solutions internship.
 GitHub: https://github.com/rachurisampreeth
 
 Repository: https://github.com/rachurisampreeth/aerosaga
+
 
 
 
