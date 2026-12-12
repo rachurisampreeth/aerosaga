@@ -1,0 +1,34 @@
+**/.env
+**/node_modules/
+**/target/
+**/dist/
+**/.idea/
+*.log
+.DS_Store
+
+frontend/public/cesium/
+
+# Backup and temporary files
+*.bak
+*.tmp
+build-log.txt
+
+# IDE configuration
+**/.vscode/
+*.iml
+
+# Test reports
+audit-*.json
+**/coverage/
+**/test-results/
+
+# Environment credentials
+**/.env.local
+**/.env.*.local
+**/.env.production
+**/.env.development
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+

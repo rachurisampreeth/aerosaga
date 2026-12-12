@@ -1,0 +1,25 @@
+.aero-map { background: #111e2b; }
+.aero-map .map-tag { max-width: 42%; }
+.aero-map .map-tag small { display: block; margin-top: 4px; font-weight: 400; color: #526477; }
+.aero-map .aero-map-tools { max-width: 63%; flex-wrap: wrap; justify-content: flex-end; }
+.aero-map .aero-map-tools select { width: auto; max-width: 100%; min-width: 110px; font-size: 12px; background: #fff; }
+.aero-map .aero-camera-controls { position: absolute; top: 96px; right: 12px; display: grid; gap: 5px; justify-items: end; }
+.aero-map .aero-camera-controls button { min-width: 38px; background: #fff; }
+.aero-map .aero-camera-controls button:hover:not(:disabled) { background: #edf4fa; }
+.aero-map .aero-camera-controls button:first-child, .aero-map .aero-camera-controls button:nth-child(2) { font-size: 19px; line-height: 1; }
+.aero-map .map-error { top: 76px; max-width: calc(100% - 155px); }
+.aero-map .legend { bottom: 12px; max-width: calc(100% - 24px); }
+/* Native Cesium credits remain available, outside the map imagery. */
+.aero-map .map-attribution { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 14px; padding: 5px 12px; min-height: 34px; background: #fff; border-top: 1px solid #dbe2e8; color: #34485a; }
+.aero-map .map-native-credits { position: relative; min-width: 0; max-width: 100%; }
+.aero-map .map-native-credits .cesium-widget-credits { position: static; display: block; color: #34485a; font-size: 11px; text-shadow: none; }
+.aero-map .map-native-credits .cesium-credit-text, .aero-map .map-native-credits a, .aero-map .map-native-credits .cesium-credit-expand-link { color: #34485a; text-shadow: none; }
+.aero-map .aero-map-credit { color: #34485a; font-size: 11px; font-weight: 500; margin-left: auto; }
+.aero-map .map-native-credits .cesium-credit-logoContainer img { max-width: 120px; height: auto; }
+.aero-map:fullscreen { width: 100vw; height: 100vh; background: #111e2b; }
+@media(max-width: 600px){
+  .aero-map .map-tag { top: 94px; max-width: calc(100% - 135px); }
+  .aero-map .aero-map-tools { max-width: calc(100% - 24px); }
+  .aero-map .map-error { top: 150px; }
+  .aero-map .aero-camera-controls { top: 96px; }
+}

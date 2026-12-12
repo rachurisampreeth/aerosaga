@@ -1,0 +1,17 @@
+server:
+  port: ${SERVER_PORT:8081}
+  address: ${SERVER_ADDRESS:127.0.0.1}
+spring:
+  task:
+    scheduling:
+      pool:
+        size: 3
+  application:
+    name: AeroSaga
+  config:
+    import: optional:file:.env[.properties]
+aerosaga:
+  temporal-target: ${TEMPORAL_TARGET:127.0.0.1:7233}
+  namespace: ${TEMPORAL_NAMESPACE:default}
+  allowed-origin: ${ALLOWED_ORIGIN:http://localhost:5173}
+  queue: DRONE_MISSION_QUEUE
